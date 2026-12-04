@@ -1,6 +1,6 @@
 {
   "name": "@littlebutter/helpful-workflow",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Governed, auditable Claude Code feature workflow using OpenSpec, Superpowers and optional Agentic QE",
   "type": "module",
   "main": "./src/index.js",
