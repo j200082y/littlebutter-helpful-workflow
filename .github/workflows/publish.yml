@@ -1,0 +1,60 @@
+name: Publish to npm
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: npm-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          registry-url: 'https://registry.npmjs.org'
+          package-manager-cache: false
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Run tests
+        run: npm test
+
+      - name: Build package
+        run: npm run build --if-present
+
+      - name: Preview package contents
+        run: npm pack --dry-run
+
+      - name: Check and publish new version
+        shell: bash
+        run: |
+          PACKAGE=$(node -p "require('./package.json').name")
+          VERSION=$(node -p "require('./package.json').version")
+
+          echo "Package: $PACKAGE"
+          echo "Version: $VERSION"
+
+          VERSIONS=$(npm view "$PACKAGE" versions --json --prefer-online)
+
+          if node -e 'const v=JSON.parse(process.argv[1]); process.exit([v].flat().includes(process.argv[2]) ? 0 : 1)' "$VERSIONS" "$VERSION"; then
+            echo "Version $VERSION already exists. Skipping publish."
+          else
+            echo "Publishing version $VERSION"
+            npm publish --access public
+          fi
