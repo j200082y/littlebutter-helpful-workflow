@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "adapters": [
+    "claude"
+  ],
+  "files": {
+    ".claude/helpful-workflow/CLAUDE.workflow.snippet.md": "1cc4e4eb39ede313806963586dae06f73364b20f32380e43191306f55ed9fe3d",
+    ".claude/skills/continue-feature/SKILL.md": "5014b14193026942e4a9225e138853e25cb377b71839e1bec25f9a485cc21dc7",
+    ".claude/skills/init-helpful-workflow/SKILL.md": "dca2474bbc77ae2449bd93a355e819857789456f511119db97a53f0b9dfc9ffe",
+    ".claude/skills/kickoff-new-feature/SKILL.md": "5a391013e5312cc8a7476dbf4f571789bb173bd6d888c073e03d3f73566ec139",
+    ".claude/skills/specialist-qe/SKILL.md": "806a3f60855a17d896e9475dedbf183aca04261558c349a428fd5e9480fca467",
+    ".claude/workflows/feature-lifecycle.md": "4012cf45f5c3e04f5bef423cd7dfa17889371ccc8d6078fcd02d543163e3afee",
+    ".claude/workflows/initialization.md": "039f6435a5c418717f820100ddf0ab0ec5596563c5ab0e430c14586105309b3d",
+    ".claude/workflows/safe-resume.md": "9932cde999f13f0e62406e2d9ca59e2a9976afbb518a92c9ff6c085273b35296",
+    ".claude/workflows/verification.md": "4f26d3fe0da1c8cf299715f7090cda291790c1b2ca3e70f9ba69b55b55509b4a"
+  },
+  "installedAt": "2026-12-04T02:24:31.858Z",
+  "updatedAt": "2026-12-04T02:24:31.858Z"
+}

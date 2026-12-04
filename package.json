@@ -1,0 +1,51 @@
+{
+  "name": "@littlebutter/helpful-workflow",
+  "version": "1.0.0",
+  "description": "Governed, auditable Claude Code feature workflow using OpenSpec, Superpowers and optional Agentic QE",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "helpful-workflow": "./bin/helpful-workflow.js"
+  },
+  "scripts": {
+    "postinstall": "node ./scripts/postinstall.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "src/",
+    "payload/",
+    "README.md",
+    "WORKFLOW.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude-code",
+    "openspec",
+    "superpowers",
+    "agentic-qe",
+    "tdd",
+    "workflow"
+  ],
+  "license": "MIT",
+  "author": "littlebutter",
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/j200082y/littlebutter-helpful-workflow.git"
+  },
+  "homepage": "https://github.com/j200082y/littlebutter-helpful-workflow.git#readme",
+  "bugs": {
+    "url": "https://github.com/j200082y/littlebutter-helpful-workflow.git/issues"
+  }
+}

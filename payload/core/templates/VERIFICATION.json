@@ -1,0 +1,13 @@
+{
+  "codeRevision":"<from status/checkpoint>","specRevision":"<approved spec revision>","testRevision":"<approved strategy revision>",
+  "approvedTests":{"passed":true,"details":"executed test IDs and output"},
+  "regressions":{"passed":true,"details":"executed regression command and output"},
+  "build":{"passed":true,"details":"observed build command and result"},
+  "staticAnalysis":{"passed":true,"details":"observed lint/typecheck result"},
+  "requiredChecks":{"passed":true,"details":"repository-required checks"},
+  "traceability":{"passed":true,"details":"requirement-to-test IDs"},
+  "tasks":{"passed":true,"details":"tasks.md completion evidence"},
+  "specConsistency":{"passed":true,"details":"approved spec/design comparison"},
+  "qeFindings":{"passed":true,"details":"QE results or explicit skip"},
+  "blockingIssues":0
+}
